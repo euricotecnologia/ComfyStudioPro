@@ -17,6 +17,15 @@
   <img alt="licença" src="https://img.shields.io/badge/licen%C3%A7a-todos%20os%20direitos%20reservados-lightgrey">
 </p>
 
+<p align="center">
+  <a href="instalador/Comfy-Studio-Pro_1.1.0_x64-setup.rar"><img alt="Baixar o instalador" src="https://img.shields.io/badge/%E2%AC%87%20Baixar%20o%20instalador-v1.1%20para%20Windows-F2B544?style=for-the-badge"></a>
+</p>
+
+<p align="center">
+  Clique em <b>Baixar o instalador</b>, extraia o arquivo (WinRAR ou 7-Zip) e execute o <code>.exe</code>.<br>
+  O arquivo também está na pasta <a href="instalador"><code>instalador/</code></a> e nas <a href="../../releases">Releases</a>.
+</p>
+
 ---
 
 ## Sumário
@@ -220,9 +229,9 @@ RAM abaixo de 16 GB também indica o Comfy Cloud. Quem tem 8 GB de vídeo deve t
 
 ## Download e instalação
 
-O Studio é distribuído como **instalador para Windows**, pela página de **[Releases](../../releases)** deste repositório.
+O Studio é distribuído como **instalador para Windows**.
 
-1. Em **Releases**, baixe o arquivo `Comfy-Studio-Pro_1.1.0_x64-setup.rar` da versão **v1.1** e extraia-o (o WinRAR ou o 7-Zip abrem). Dentro está o `Comfy Studio Pro_1.1.0_x64-setup.exe`.
+1. Baixe **[Comfy-Studio-Pro_1.1.0_x64-setup.rar](instalador/Comfy-Studio-Pro_1.1.0_x64-setup.rar)** (também em **[Releases](../../releases)**, versão **v1.1**) e extraia-o (o WinRAR ou o 7-Zip abrem). Dentro está o `Comfy Studio Pro_1.1.0_x64-setup.exe`.
 2. Execute o instalador. A pasta padrão é `C:\KarnoX\ComfyStudioPro` e é criado o atalho **Comfy Studio Pro** na área de trabalho. Não precisa de permissão de administrador.
 3. Abra o Studio. Na primeira vez, a janela de verificação mostra o seu computador e o que falta instalar.
 4. Instale o **Comfy Desktop** (botão na janela), abra-o uma vez, e baixe os modelos pela janela *Modelos*.
